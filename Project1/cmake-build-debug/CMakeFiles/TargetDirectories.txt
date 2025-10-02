@@ -1,0 +1,3 @@
+C:/Users/migue/Downloads/FEUP-DA-2024-PRJ1_G07_T14/DA2324_PRJ1_G14_7/cmake-build-debug/CMakeFiles/DA2324_PRJ1_G14_7.dir
+C:/Users/migue/Downloads/FEUP-DA-2024-PRJ1_G07_T14/DA2324_PRJ1_G14_7/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/migue/Downloads/FEUP-DA-2024-PRJ1_G07_T14/DA2324_PRJ1_G14_7/cmake-build-debug/CMakeFiles/rebuild_cache.dir
